@@ -1,0 +1,187 @@
+/* ======== RESET ======== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* ======== CORPO ======== */
+body {
+  background: linear-gradient(135deg, #7fd8f5, #6a7dfc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* ======== CONTAINER PRINCIPAL ======== */
+.container {
+  display: flex;
+  background: white;
+  border-radius: 20px;
+  overflow: hidden;
+  width: 950px;
+  max-width: 95%;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* ======== BOX DE CADASTRO ======== */
+.login-box {
+  flex: 1;
+  background: #2ea8f0;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 50px;
+}
+
+.login-box h1 {
+  font-size: 2rem;
+  margin-bottom: 25px;
+  letter-spacing: 1px;
+}
+
+/* ======== FORM ======== */
+form {
+  width: 100%;
+  max-width: 320px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* ======== INPUTS ======== */
+input {
+  width: 100%;
+  padding: 12px 15px;
+  margin: 8px 0;
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  border-radius: 30px;
+  background: transparent;
+  color: white;
+  outline: none;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+}
+
+input::placeholder {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.login-box input:focus {
+  border-color: #2ecc71;
+  box-shadow: 0 0 8px rgba(46, 204, 113, 0.6);
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* ======== CONTAINER DA SENHA ======== */
+.password-container {
+  position: relative;
+  width: 100%;
+}
+
+.password-container input {
+  width: 100%;
+}
+
+.eye-btn {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+}
+
+/* ======== BOTÃO DE CADASTRO ======== */
+.login-btn {
+  width: 100%;
+  background: #2ad46b;
+  border: none;
+  padding: 12px;
+  margin-top: 15px;
+  border-radius: 30px;
+  color: white;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+  background: #27c562;
+  transform: scale(1.03);
+}
+
+/* ======== LINK "JÁ TEM CONTA" ======== */
+.signup-link {
+  color: white;
+  font-size: 0.9rem;
+  margin-top: 12px;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.signup-link:hover {
+  opacity: 0.8;
+}
+
+/* ======== ÁREA DA IMAGEM ======== */
+.image-box {
+  flex: 1;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+}
+
+.image-box img {
+  width: 90%;
+  max-width: 380px;
+  height: auto;
+}
+
+/* ======== ERROS ======== */
+.erro {
+  width: 100%;
+  text-align: left;
+  font-size: 0.85rem;
+  color: #ffdede;
+  padding-left: 10px;
+  margin-top: -4px;
+  margin-bottom: 6px;
+}
+
+/* ======== ANIMAÇÃO ======== */
+.login-box.animate {
+  opacity: 1;
+  transform: scale(1) translateY(0);
+}
+
+/* ======== RESPONSIVIDADE ======== */
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column-reverse;
+    width: 90%;
+    height: auto;
+  }
+
+  .login-box {
+    padding: 40px 25px;
+  }
+
+  .image-box {
+    padding: 20px;
+  }
+
+  .image-box img {
+    width: 70%;
+  }
+}

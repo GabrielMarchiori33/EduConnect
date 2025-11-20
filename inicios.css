@@ -1,0 +1,245 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    min-height: 100vh;
+    background: #fdfdfd;
+    flex-wrap: wrap;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: rgb(199, 216, 235);
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+    color: #000;
+    flex-shrink: 0;
+}
+
+.sidebar .logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.sidebar .logo img {
+    width: 110px;
+    max-width: 80%;
+}
+
+.sidebar .menu {
+    list-style: none;
+    padding: 0 20px;
+    margin-top: 10px;
+    flex-grow: 1;
+}
+
+/* Alteração: Estiliza a tag <a> dentro do <li> */
+.sidebar .menu li a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 16px;
+    font-size: 18px;
+    transition: 0.3s;
+    color: #000; /* Garante que a cor do texto seja preta */
+    border-radius: 10px;
+    text-decoration: none; /* Remove o sublinhado */
+}
+
+.sidebar .menu li a:hover {
+    background-color: #7d96d0;
+}
+
+.sidebar .menu li i {
+    font-size: 26px;
+}
+
+.sidebar .bottom-menu {
+    padding: 14px 20px;
+    border-top: 1px solid #2e4b8a;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #000;
+}
+
+.sidebar .bottom-menu .admin,
+.sidebar .bottom-menu .logout {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.sidebar .bottom-menu i {
+    font-size: 24px;
+}
+
+/* Main content */
+.main {
+    flex: 1;
+    padding: 40px;
+    text-align: center;
+    min-width: 0;
+}
+
+.main h1 {
+    font-size: clamp(28px, 5vw, 42px);
+    margin-bottom: 10px;
+}
+
+.main p {
+    font-size: clamp(14px, 2vw, 18px);
+    margin-bottom: 50px;
+    color: #333;
+    white-space: pre;
+    min-height: 24px;
+}
+
+/* ================= CARDS ================= */
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centraliza tudo horizontalmente */
+    align-items: flex-start;
+    gap: 25px;
+    width: 100%;
+    max-width: 950px;
+    margin: 40px auto 0;
+    padding: 0 10px;
+}
+
+
+/* 🔧 Ajuste exclusivo para o painel do ADMIN */
+.main.admin .cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    max-width: 950px;
+    margin: 40px auto 0;
+}
+
+.card {
+    background: linear-gradient(145deg, #f0f5ff, #ffffff);
+    padding: 20px 16px;
+    border-radius: 14px;
+    width: 100%;
+    max-width: 280px;
+    text-align: center;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 10px rgba(0, 51, 153, 0.1);
+    border: 1px solid #d4e0ff;
+    height: 140px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 18px rgba(0, 51, 153, 0.2);
+    border-color: #a9c2ff;
+}
+
+.card h3 {
+    font-size: clamp(16px, 2vw, 18px);
+    margin-bottom: 18px;
+    color: #333;
+}
+
+.card .number {
+    font-size: clamp(24px, 2vw, 30px);
+    font-weight: bold;
+    color: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .sidebar {
+        width: 200px;
+    }
+}
+
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+    
+    .sidebar {
+        width: 100%;
+        flex-direction: row;
+        justify-content: space-around;
+        padding: 10px 0;
+    }
+    
+    .sidebar .menu {
+        display: flex;
+        flex-direction: row;
+        padding: 0;
+        margin-top: 0;
+        gap: 10px;
+    }
+
+    .sidebar .menu li a {
+        padding: 8px;
+        font-size: 14px;
+    }
+    
+    .sidebar .logo {
+        margin-bottom: 0;
+    }
+    
+    .main {
+        padding: 20px;
+    }
+    
+    .cards {
+        gap: 15px;
+    }
+    
+    .card {
+        width: 80%;
+        padding: 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .sidebar {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .sidebar .menu {
+        flex-direction: column;
+        gap: 5px;
+    }
+    
+    .card {
+        width: 90%;
+        padding: 15px;
+    }
+    
+    .main h1 {
+        font-size: 24px;
+    }
+    
+    .main p {
+        font-size: 14px;
+    }
+}
