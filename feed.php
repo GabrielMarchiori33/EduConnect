@@ -342,10 +342,10 @@ body{display:flex;min-height:100vh;background:#fdfdfd;}
     <h2>Avaliação</h2>
     <form id="form-feedback" class="modal-form" method="post">
       <label for="modal-titulo">Título da sua avaliação:</label>
-      <input type="text" id="modal-titulo" name="titulo" placeholder="Ex: Ótimo serviço" required>
+      <input type="text" maxlength="50" id="modal-titulo" name="titulo" placeholder="Ex: Ótimo serviço" required>
 
       <label for="modal-mensagem">Deixe-nos uma avaliação:</label>
-      <textarea id="modal-mensagem" name="mensagem" rows="4" placeholder="Escreva seu feedback..." required></textarea>
+      <textarea id="modal-mensagem" maxlength="350" name="mensagem" rows="4" placeholder="Escreva seu feedback..." required></textarea>
 
       <div class="star-rating" id="star-rating">
         <input type="radio" name="estrelas" id="star5" value="5"><label for="star5">★</label>
